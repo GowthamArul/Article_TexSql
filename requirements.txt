@@ -1,0 +1,6 @@
+"fastapi[standard]"
+psycopg[binary]
+SQLAlchemy
+prometheus-client
+requests
+orjson
